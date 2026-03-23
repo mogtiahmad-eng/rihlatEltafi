@@ -1,0 +1,17 @@
+{
+  "name": "تطبيق رحلة تعافي",
+  "short_name": "تعافي",
+  "description": "رفيقك في رحلة التعافي وبناء حياة جديدة",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#4F46E5",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/744/744922.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
